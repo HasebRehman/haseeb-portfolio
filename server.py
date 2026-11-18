@@ -7,6 +7,11 @@ import importlib
 import email_service
 import chatbot_service
 
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
+
 PORT = 3000
 DIRECTORY = os.path.dirname(os.path.abspath(__file__))
 
